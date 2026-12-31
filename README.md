@@ -4,7 +4,7 @@
 
 I enjoy building practical web applications and learning how software systems work end to end. My interests include backend development, full-stack engineering, cloud infrastructure, and writing clean, maintainable code.
 
-- 🎓 Pursuing **MCA (Computer Applications)** at Dr. D. Y. Patil PG SMR
+- 🎓 Pursuing **MCA (Computer Applications)** at **DPGU School of Management & Research (SMR)**
 - 💻 Building projects with **Java, Python, Django, Spring Boot, React, and Node.js**
 - ☁️ Exploring **Docker, CI/CD, AWS, Terraform, and cloud infrastructure**
 - 🌱 Currently strengthening my skills in backend engineering, system design, and cloud technologies
