@@ -1,6 +1,6 @@
 # Rushikesh Jadkar
 
-I'm an MCA student at **Dr. D. Y. Patil PG School of Management & Research**, focused on backend and full-stack application development. I build projects with Java, Python, and JavaScript, and work with REST APIs, databases, authentication, containers, and CI workflows.
+I'm pursuing an MCA at **DPGU School of Management & Research (SMR)**, focused on backend and full-stack application development. I build projects with Java, Python, and JavaScript, and work with REST APIs, databases, authentication, containers, and CI workflows.
 
 ## Technical Skills
 
