@@ -7,7 +7,7 @@ I like taking a project from an idea to a working application, understanding how
 ## Technologies
 
 - **Languages:** Java, Python, JavaScript, SQL
-- **Backend:** Spring Boot, Django, Node.js, Express
+- **Backend:** Spring Boot, Django, FastAPI, Node.js, Express
 - **Frontend:** React, HTML, CSS, Bootstrap
 - **Databases:** MySQL, MongoDB, SQLite
 - **Tools and platforms:** Git, GitHub Actions, Docker, AWS
